@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT: Update the title and description for each project. -->
+  <title>Project Title — Noor Interior Design</title>
+  <meta name="description" content="Case study: [Project Title]. Interior design by Noor Interior, Muscat." />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="icon" href="../assets/logos/noor-logo-solid.png" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="../index.html">
+      <img class="nav-logo" src="../assets/logos/noor-logo.png" alt="Noor Interior" />
+      <span class="nav-logo-text">Noor Interior</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../index.html#portfolio" data-en="Work" data-ar="الأعمال">Work</a></li>
+      <li><a href="about.html" data-en="About" data-ar="عنّا">About</a></li>
+      <li><a href="../index.html#contact" data-en="Contact" data-ar="تواصل">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:1rem;">
+      <button class="nav-lang" aria-label="Switch language">عربي</button>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════════════
+       CASE STUDY HERO
+       ════════════════════════════════════════════════════════ -->
+  <div class="case-hero">
+    <div class="case-hero-bg">
+      <!-- EDIT: hero image for this project, ideally 1920px+ wide, landscape. -->
+      <img src="../assets/projects/project-08/hero.jpg" alt="Project Title" loading="lazy" onerror="this.closest('.case-hero-bg').style.background='linear-gradient(135deg,#141414,#1c1c1c)'; this.style.display='none';" />
+    </div>
+    <div class="case-hero-overlay"></div>
+    <div class="case-hero-content">
+      <a href="../index.html#portfolio" class="btn-back">
+        <span data-en="All Projects" data-ar="جميع المشاريع">All Projects</span>
+      </a>
+      <!-- EDIT: Update project number -->
+      <p class="t-label" style="margin-bottom:1rem;">08 / 10</p>
+      <h1 class="t-display">
+        <span class="lang-en"><!-- EDIT: project name, 2–4 words -->Project Title</span>
+        <span class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;"><!-- EDIT: Arabic project name -->اسم المشروع</span>
+      </h1>
+      <div class="case-meta">
+        <div class="case-meta-item">
+          <span class="case-meta-label" data-en="Type" data-ar="النوع">Type</span>
+          <!-- EDIT: Project type -->
+          <span class="case-meta-value lang-en">Residential</span>
+          <span class="case-meta-value lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;">سكني</span>
+        </div>
+        <div class="case-meta-item">
+          <span class="case-meta-label" data-en="Location" data-ar="الموقع">Location</span>
+          <!-- EDIT: Project location -->
+          <span class="case-meta-value">Muscat, Oman</span>
+        </div>
+        <div class="case-meta-item">
+          <span class="case-meta-label" data-en="Year" data-ar="السنة">Year</span>
+          <!-- EDIT: Completion year -->
+          <span class="case-meta-value">2024</span>
+        </div>
+        <div class="case-meta-item">
+          <span class="case-meta-label" data-en="Area" data-ar="المساحة">Area</span>
+          <!-- EDIT: Floor area -->
+          <span class="case-meta-value">— m²</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECTION 1 — CONCEPT CANVAS
+       ════════════════════════════════════════════════════════ -->
+  <section class="concept-canvas">
+    <div class="section-inner" style="max-width:1200px;margin:0 auto;">
+      <p class="t-label reveal" data-en="Design Concept" data-ar="مفهوم التصميم">Design Concept</p>
+      <div class="section-divider reveal" style="margin:1.2rem 0;background:var(--gold);"></div>
+      <div class="concept-grid">
+        <blockquote class="concept-quote reveal">
+          <span class="lang-en">
+            <!-- EDIT: one evocative sentence capturing the design concept, e.g. "A home designed as an exhale." -->
+            [Replace with a one-sentence concept statement for this project — your design intent in its purest form.]
+          </span>
+          <span class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;">
+            [أضف عبارة المفهوم التصميمي هنا بالعربية]
+          </span>
+        </blockquote>
+        <div>
+          <div class="concept-text reveal reveal-delay-1">
+            <p class="lang-en">
+              <!-- EDIT: 2–3 paragraphs — the client brief, the design challenge, the concept strategy. -->
+              [Client Brief]: [Replace with the client's brief — what they asked for, what they needed, and what the space was intended to become.]
+            </p>
+            <p class="lang-en" style="margin-top:1.2rem;">
+              [Design Challenge]: [Replace with the specific design challenge this project presented — whether spatial, material, emotional, or client-related.]
+            </p>
+            <p class="lang-en" style="margin-top:1.2rem;">
+              [Concept Strategy]: [Replace with the concept or approach you developed — how you translated the brief into a spatial idea.]
+            </p>
+            <p class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;margin-top:1.2rem;">
+              [أضف وصف المشروع باللغة العربية هنا]
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECTION 2 — MOOD BOARD
+       ════════════════════════════════════════════════════════ -->
+  <section class="section" style="padding:0;background:var(--black);">
+    <div style="padding:3rem 3rem 1rem;">
+      <p class="t-label reveal" data-en="Mood Board" data-ar="لوحة المزاج">Mood Board</p>
+      <div class="section-divider reveal" style="margin:1rem 0;"></div>
+      <p class="t-body reveal reveal-delay-1" style="max-width:500px;">
+        <span class="lang-en">
+          <!-- EDIT: short description of the mood/atmosphere captured — feeling, texture, palette. -->
+          [Replace with a short description of the mood and atmosphere you were capturing in your initial concept — the feeling, palette, or references that guided your vision.]
+        </span>
+        <span class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;">
+          [أضف وصف لوحة المزاج هنا]
+        </span>
+      </p>
+    </div>
+    <!--
+      MOOD BOARD GRID — replace each placeholder div with:
+        <img src="../assets/projects/project-08/mood-1.jpg" alt="Mood reference" loading="lazy" />
+      Adjust .tall / .wide classes to change the grid rhythm.
+    -->
+    <div class="moodboard-grid" style="padding:0 3rem 3rem;">
+      <div class="moodboard-cell tall" style="height:520px;">
+        <div class="moodboard-cell-ph" style="height:100%;">Mood Image 1 (Tall)</div>
+      </div>
+      <div class="moodboard-cell" style="height:250px;">
+        <div class="moodboard-cell-ph">Mood Image 2</div>
+      </div>
+      <div class="moodboard-cell" style="height:250px;">
+        <div class="moodboard-cell-ph">Mood Image 3</div>
+      </div>
+      <div class="moodboard-cell wide" style="height:250px;">
+        <div class="moodboard-cell-ph">Mood Image 4 (Wide)</div>
+      </div>
+      <div class="moodboard-cell" style="height:250px;">
+        <div class="moodboard-cell-ph">Mood Image 5</div>
+      </div>
+      <div class="moodboard-cell" style="height:250px;">
+        <div class="moodboard-cell-ph">Mood Image 6</div>
+      </div>
+      <div class="moodboard-cell wide" style="height:250px;">
+        <div class="moodboard-cell-ph">Mood Image 7 (Wide)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECTION 3 — DESIGN PROCESS
+       ════════════════════════════════════════════════════════ -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-header-left">
+          <p class="t-label" data-en="The Process" data-ar="العملية">The Process</p>
+          <div class="section-divider" style="margin-top:0.8rem;"></div>
+          <h2 class="t-heading" style="margin-top:0.8rem;">
+            <span class="lang-en">How the space was built</span>
+            <span class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;">كيف بُني الفضاء</span>
+          </h2>
+        </div>
+      </div>
+      <!-- PROCESS STEPS — 3 phases. EDIT each phase name, description, and image. -->
+      <div class="process-grid">
+        <!-- STEP 1 -->
+        <div class="process-step reveal">
+          <div class="process-step-img">
+            <!-- EDIT: floor plan drawing, client meeting, or site survey photo. -->
+            <div class="project-card-placeholder" style="height:100%;color:#333;">Add Process Image 1</div>
+          </div>
+          <p class="process-step-num" data-en="Phase 01" data-ar="المرحلة الأولى">Phase 01</p>
+          <h3 class="process-step-title">
+            <span class="lang-en"><!-- EDIT --> Initial Survey & Brief</span>
+            <span class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;">المسح الأولي والإحاطة</span>
+          </h3>
+          <p class="process-step-desc">
+            <span class="lang-en">
+              [Describe what the initial survey and client briefing process looked like for this specific project — what you discovered about the space, the client's vision, and the existing conditions.]
+            </span>
+            <span class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;">[أضف وصف المرحلة الأولى]</span>
+          </p>
+        </div>
+        <!-- STEP 2 -->
+        <div class="process-step reveal reveal-delay-1">
+          <div class="process-step-img">
+            <!-- EDIT: design development — drawings, 3D renders in progress, mood boards. -->
+            <div class="project-card-placeholder" style="height:100%;color:#333;">Add Process Image 2</div>
+          </div>
+          <p class="process-step-num" data-en="Phase 02" data-ar="المرحلة الثانية">Phase 02</p>
+          <h3 class="process-step-title">
+            <span class="lang-en"><!-- EDIT --> Concept Development</span>
+            <span class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;">تطوير المفهوم</span>
+          </h3>
+          <p class="process-step-desc">
+            <span class="lang-en">
+              [Describe the concept development phase — how the design idea evolved, key decisions about layout, materials, and atmosphere, and how you presented it to the client.]
+            </span>
+            <span class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;">[أضف وصف المرحلة الثانية]</span>
+          </p>
+        </div>
+        <!-- STEP 3 -->
+        <div class="process-step reveal reveal-delay-2">
+          <div class="process-step-img">
+            <!-- EDIT: execution/installation photo. -->
+            <div class="project-card-placeholder" style="height:100%;color:#333;">Add Process Image 3</div>
+          </div>
+          <p class="process-step-num" data-en="Phase 03" data-ar="المرحلة الثالثة">Phase 03</p>
+          <h3 class="process-step-title">
+            <span class="lang-en"><!-- EDIT --> Execution & Installation</span>
+            <span class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;">التنفيذ والتركيب</span>
+          </h3>
+          <p class="process-step-desc">
+            <span class="lang-en">
+              [Describe how the project was executed — contractor relationships, material sourcing, any challenges during installation, and how the design held up against the concept.]
+            </span>
+            <span class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;">[أضف وصف المرحلة الثالثة]</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECTION 4 — 3D RENDERS
+       ════════════════════════════════════════════════════════ -->
+  <section class="section" style="background:#0d0d0d;padding:6rem 3rem;">
+    <div class="section-inner">
+      <p class="t-label reveal" data-en="3D Visualisation" data-ar="التصور ثلاثي الأبعاد">3D Visualisation</p>
+      <div class="section-divider reveal" style="margin:1rem 0;"></div>
+      <p class="t-body reveal reveal-delay-1" style="max-width:520px;margin-bottom:3rem;">
+        <span class="lang-en">
+          <!-- EDIT: role of 3D renders in this project — what they communicated, how they guided decisions. -->
+          [Add a sentence about the role of 3D visualisation in this project — what they helped communicate to the client, or how they guided decision-making.]
+        </span>
+        <span class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;">[أضف ملاحظة حول التصور ثلاثي الأبعاد]</span>
+      </p>
+      <!-- 3D RENDERS GALLERY — add/remove blocks as needed -->
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;">
+        <div class="reveal" style="height:420px;background:#1a1a1a;overflow:hidden;">
+          <div class="project-card-placeholder" style="height:100%;color:#333;">Add 3D Render 1</div>
+        </div>
+        <div class="reveal reveal-delay-1" style="height:420px;background:#1a1a1a;overflow:hidden;">
+          <div class="project-card-placeholder" style="height:100%;color:#333;">Add 3D Render 2</div>
+        </div>
+        <div class="reveal" style="height:420px;background:#1a1a1a;overflow:hidden;">
+          <div class="project-card-placeholder" style="height:100%;color:#333;">Add 3D Render 3</div>
+        </div>
+        <div class="reveal reveal-delay-1" style="height:420px;background:#1a1a1a;overflow:hidden;">
+          <div class="project-card-placeholder" style="height:100%;color:#333;">Add 3D Render 4</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECTION 5 — MATERIAL LIBRARY
+       ════════════════════════════════════════════════════════ -->
+  <section class="material-library">
+    <div class="section-inner">
+      <p class="t-label reveal" data-en="Material Library" data-ar="مكتبة المواد">Material Library</p>
+      <div class="section-divider reveal" style="margin:1rem 0;"></div>
+      <p class="t-body reveal reveal-delay-1" style="max-width:520px;margin-bottom:3rem;">
+        <span class="lang-en">
+          <!-- EDIT: material philosophy for this project. -->
+          [Add a sentence about the material palette chosen for this project and why.]
+        </span>
+        <span class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;">[أضف ملاحظة حول المواد]</span>
+      </p>
+      <!-- MATERIAL CARDS — replace image + name + description for each -->
+      <div class="material-grid">
+        <div class="material-card reveal">
+          <div class="material-swatch">
+            <!-- EDIT: <img src="../assets/projects/project-08/mat-1.jpg" alt="Material name" loading="lazy" /> -->
+            <div class="project-card-placeholder" style="height:100%;color:#333;font-size:0.6rem;">Material Texture Photo</div>
+          </div>
+          <p class="material-name">Material Name</p>
+          <p class="material-desc">Finish · Application area · Source or supplier</p>
+        </div>
+        <div class="material-card reveal reveal-delay-1">
+          <div class="material-swatch">
+            <div class="project-card-placeholder" style="height:100%;color:#333;font-size:0.6rem;">Material Texture Photo</div>
+          </div>
+          <p class="material-name">Material Name</p>
+          <p class="material-desc">Finish · Application area</p>
+        </div>
+        <div class="material-card reveal reveal-delay-2">
+          <div class="material-swatch">
+            <div class="project-card-placeholder" style="height:100%;color:#333;font-size:0.6rem;">Material Texture Photo</div>
+          </div>
+          <p class="material-name">Material Name</p>
+          <p class="material-desc">Finish · Application area</p>
+        </div>
+        <div class="material-card reveal reveal-delay-3">
+          <div class="material-swatch">
+            <div class="project-card-placeholder" style="height:100%;color:#333;font-size:0.6rem;">Material Texture Photo</div>
+          </div>
+          <p class="material-name">Material Name</p>
+          <p class="material-desc">Finish · Application area</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECTION 6 — BEFORE / AFTER SLIDER
+       ════════════════════════════════════════════════════════ -->
+  <section class="before-after section">
+    <div class="section-inner">
+      <p class="t-label reveal" data-en="Before & After" data-ar="قبل وبعد">Before & After</p>
+      <div class="section-divider reveal" style="margin:1rem 0;"></div>
+      <p class="t-body reveal reveal-delay-1" style="max-width:520px;margin-bottom:2rem;">
+        <span class="lang-en">
+          <!-- EDIT: describe the transformation. -->
+          [Add a sentence describing the transformation — what the space was before, and what it became.]
+        </span>
+        <span class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;">[أضف ملاحظة عن التحول]</span>
+      </p>
+
+      <!-- BEFORE/AFTER SLIDER — drag the handle left and right -->
+      <div class="slider-wrap reveal">
+        <div class="slider-before">
+          <!-- EDIT: <img src="../assets/projects/project-08/before.jpg" alt="Before" /> -->
+          <div class="project-card-placeholder" style="height:100%;color:#333;font-size:0.75rem;">
+            Add BEFORE Photo<br><span style="font-size:0.6rem;opacity:0.5;">(The space before design)</span>
+          </div>
+          <span class="label" data-en="Before" data-ar="قبل">Before</span>
+        </div>
+        <div class="slider-after">
+          <!-- EDIT: <img src="../assets/projects/project-08/after.jpg" alt="After" /> — same angle as Before for best effect -->
+          <div class="project-card-placeholder" style="height:100%;color:#555;font-size:0.75rem;background:#1a1a1a;">
+            Add AFTER Photo<br><span style="font-size:0.6rem;opacity:0.5;">(The completed design)</span>
+          </div>
+          <span class="label" data-en="After" data-ar="بعد">After</span>
+        </div>
+        <div class="slider-handle"></div>
+      </div>
+      <p style="font-size:0.65rem;letter-spacing:0.12em;text-align:center;margin-top:1rem;color:var(--mid);">
+        <span data-en="← Drag to compare →" data-ar="← اسحب للمقارنة →">← Drag to compare →</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECTION 7 — FINAL OUTCOME (Photography Gallery)
+       ════════════════════════════════════════════════════════ -->
+  <section class="section" style="background:var(--black);padding:6rem 0;">
+    <div style="padding:0 3rem 2rem;">
+      <p class="t-label reveal" data-en="Final Outcome" data-ar="النتيجة النهائية">Final Outcome</p>
+      <div class="section-divider reveal" style="margin:1rem 0;"></div>
+      <p class="t-body reveal reveal-delay-1" style="max-width:560px;margin-bottom:2rem;">
+        <span class="lang-en">
+          <!-- EDIT: reflect on the completed project — how it turned out, client response. -->
+          [Replace with a reflective statement about the completed project — how it turned out, how the client received it, and what the space does now that it didn't before.]
+        </span>
+        <span class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;">[أضف تأمل في المشروع المكتمل]</span>
+      </p>
+    </div>
+
+    <!-- FINAL PHOTOGRAPHY GALLERY — replace placeholders with final photography -->
+    <div style="height:70vh;background:#111;overflow:hidden;margin-bottom:4px;" class="reveal">
+      <div class="project-card-placeholder" style="height:100%;color:#333;">Add Final Photo 1 (Full Width)</div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:4px;">
+      <div style="height:55vh;background:#111;overflow:hidden;" class="reveal">
+        <div class="project-card-placeholder" style="height:100%;color:#333;">Add Final Photo 2</div>
+      </div>
+      <div style="height:55vh;background:#111;overflow:hidden;" class="reveal reveal-delay-1">
+        <div class="project-card-placeholder" style="height:100%;color:#333;">Add Final Photo 3</div>
+      </div>
+    </div>
+    <div style="height:70vh;background:#111;overflow:hidden;margin-bottom:4px;" class="reveal">
+      <div class="project-card-placeholder" style="height:100%;color:#333;">Add Final Photo 4 (Full Width)</div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px;">
+      <div style="height:40vh;background:#111;overflow:hidden;" class="reveal">
+        <div class="project-card-placeholder" style="height:100%;color:#333;">Detail Shot 1</div>
+      </div>
+      <div style="height:40vh;background:#111;overflow:hidden;" class="reveal reveal-delay-1">
+        <div class="project-card-placeholder" style="height:100%;color:#333;">Detail Shot 2</div>
+      </div>
+      <div style="height:40vh;background:#111;overflow:hidden;" class="reveal reveal-delay-2">
+        <div class="project-card-placeholder" style="height:100%;color:#333;">Detail Shot 3</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       SECTION 8 — DESIGN NARRATIVE
+       ════════════════════════════════════════════════════════ -->
+  <section class="concept-canvas section">
+    <div class="section-inner" style="max-width:800px;margin:0 auto;">
+      <p class="t-label reveal" style="color:var(--gold);" data-en="Design Narrative" data-ar="السرد التصميمي">Design Narrative</p>
+      <div class="section-divider reveal" style="margin:1rem 0;background:var(--gold);"></div>
+      <div class="concept-text reveal reveal-delay-1">
+        <p class="lang-en">
+          <!-- EDIT: 3–5 paragraphs — the full written case study, in Noora's voice. -->
+          [Paragraph 1 — Set the scene. Describe the space before you touched it and what the client came to you needing.]
+        </p>
+        <p class="lang-en" style="margin-top:1.5rem;">
+          [Paragraph 2 — The design concept. What idea drove everything? What were you trying to make the space feel like, and how?]
+        </p>
+        <p class="lang-en" style="margin-top:1.5rem;">
+          [Paragraph 3 — Material and spatial decisions. Walk through the key choices: the palette, textures, lighting, furniture, proportions. Why each one?]
+        </p>
+        <p class="lang-en" style="margin-top:1.5rem;">
+          [Paragraph 4 — The outcome. What does the finished space do? How did the client respond? What does it feel like to be inside it?]
+        </p>
+        <div class="lang-ar" style="display:none;font-family:'Noto Naskh Arabic',serif;direction:rtl;">
+          <p>[أضف السرد الكامل للمشروع هنا بالعربية]</p>
+          <p style="margin-top:1.5rem;">[الفقرة الثانية]</p>
+          <p style="margin-top:1.5rem;">[الفقرة الثالثة]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       NEXT / PREVIOUS PROJECT NAVIGATION
+       ════════════════════════════════════════════════════════ -->
+  <section style="background:var(--black);border-top:1px solid var(--border);padding:3rem;">
+    <div style="display:flex;justify-content:space-between;align-items:center;max-width:1200px;margin:0 auto;">
+      <a href="../index.html#portfolio" style="display:flex;flex-direction:column;gap:0.4rem;opacity:0.6;transition:opacity 0.2s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.6'">
+        <span style="font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);">← Previous</span>
+        <span style="font-family:var(--font-display);font-size:1.4rem;">All Projects</span>
+      </a>
+      <a href="project-09.html" style="display:flex;flex-direction:column;gap:0.4rem;text-align:right;opacity:0.6;transition:opacity 0.2s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.6'">
+        <span style="font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);">Next →</span>
+        <span style="font-family:var(--font-display);font-size:1.4rem;" data-en="Project 09" data-ar="المشروع التاسع">Project 09</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <span class="footer-logo">Noor Interior</span>
+    <span class="footer-copy"><span data-en="© 2024 Noor Interior Design." data-ar="© ٢٠٢٤ نور إنتيريور.">© 2024 Noor Interior Design.</span></span>
+    <nav class="footer-links">
+      <a href="../index.html#portfolio" data-en="Work" data-ar="الأعمال">Work</a>
+      <a href="about.html" data-en="About" data-ar="عنّا">About</a>
+      <a href="../index.html#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+    </nav>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
